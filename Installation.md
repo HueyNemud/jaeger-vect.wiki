@@ -1,5 +1,3 @@
-# Installation
-
 Cette page explique comment télécharger les ressources nécessaires et installer le plugin QGIS pour commencer la vectorisation des lieux ponctuels dans les feuilles de l'atlas.
 
 ## 1. Téléchargement des Ressources
@@ -39,7 +37,7 @@ Cette étape doit être répétée à chaque fois qu'une nouvelle version du plu
 
 Le plugin est maintenant installé et prêt à être utilisé.
 
-## 📝 Prochaine Étape : Démarrer la Vectorisation
+## 📝 Prochaine Étape : Démarrer la Vectorisation
 
 - suivre le tutoriel ...
 
