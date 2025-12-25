@@ -1,6 +1,43 @@
-# 🗺️ Guide de vectorisation des lieux ponctuels sur sur l'atlas d’Allemagne de Jäger
+# Repérer et vectoriser les lieux ponctuels symbolisés sur l'atlas d’Allemagne de Jäger
 
 Ce guide explique comment vectoriser les **lieux** (villes, bourgs et autres lieux ponctuels) à partir des feuilles de l’**Atlas d’Allemagne de Jäger**, à l’aide du **plugin de vectorisation par rectangles** intégré au projet QGIS.
+
+## Catégories de lieux à vectoriser
+
+Dans la carte de Jäger, les lieux ponctuels, habités ou non, sont représentés par une gamme de symboles qui reprend les codes occidentaux de la cartographie à petite échelle des XVIII-XVIIIIe siècles.
+Cette symbologie ne suffit cependant pas toujours à discriminer les lieux.
+La graphie du toponyme gravé qui l'accompagne intervient également dans sa caractérisation.
+On distingue trois grandes catégories de lieux ponctuels : 
+
+1. **Les villes** sont représentées par une forme géométrique décrivant la "tache urbaine" cerclée de fortifications. Cette tache urbaine est normalement lavée en rouge, mais les omissions sont régulières.
+La lettre d'une ville est **toujours en majuscules**.
+
+Par exemple, la ville de Gerolstein :
+
+<img width="530" height="159" alt="Ville de Gerolstein" src="https://github.com/user-attachments/assets/05ca9900-338d-4ee5-b5bf-f8201d031630" />
+
+
+2. **Les bourgs** sont semblables aux villes, mais s'en distingue par leur **lettre en minuscules**.
+
+Par exemple, le bourg de Pruym (aujourd'hui Prüm) : 
+
+<img width="392" height="150" alt="image" src="https://github.com/user-attachments/assets/8880a334-3e10-4bd7-9fe7-a8e863830cfa" />
+ 
+
+3. Tous les **autres lieux ponctuels humains**
+
+Cette meta-catégorie regroupe tous les lieux ponctuels représentant des constructions humaines : moulins et autres bâtiments de production,  hameaux et villages, justices, etc.
+Elle contient une grande diversité de symboles dont les caractéristiques graphiques varient au sein d'une même feuille de l'atlas.
+
+Quelques exemples de ces symboles ponctuels : 
+<img width="50" height="70" alt="image" src="https://github.com/user-attachments/assets/2a3701ef-eea2-4bd1-8422-b5828c6a697c" />
+<img width="60" height="100" alt="image" src="https://github.com/user-attachments/assets/b3181557-e709-4a11-b59f-8ca309f66373" />
+<img width="58" height="50" alt="image" src="https://github.com/user-attachments/assets/d9640b74-5abe-4ad6-bfd4-c06062e79fe9" />
+
+
+
+
+
 
 L’objectif est de tracer **des rectangles englobants** autour des symboles de lieux visibles sur la carte historique, et de leur attribuer un **type**.
 
