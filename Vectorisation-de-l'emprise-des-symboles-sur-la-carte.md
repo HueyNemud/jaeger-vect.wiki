@@ -122,31 +122,42 @@ Sur la carte :
 📷 *Figure 5 – Rectangle finalisé autour d’un lieu*
 `[FIGURE À INSÉRER : rectangle terminé autour d’un symbole]`
 
+
+### 4 Sauvegarder les données
+
+Cliquez sur le bouton `sauvegarder les données` pour écrire la nouvelle entité dans la base de données Geohistoricaldata.
+
 ---
 
 ## 🔁 Modifier le type d’un rectangle existant
 
-Il est possible de corriger ou changer le type d’un rectangle déjà créé.
-
-### Procédure
-
 1. Cliquer sur le bouton du **type souhaité** dans le plugin
 2. Maintenir la touche **CTRL gauche**
 3. **Cliquer sur le rectangle** à modifier
+4. Sauvegarder les données pour écrire la modification dans la base de données Geohistoricaldata.
 
 ➡️ Le rectangle prend immédiatement le nouveau type.
 
 📷 *Figure 6 – Changement de type avec CTRL + clic*
 `[FIGURE À INSÉRER : rectangle sélectionné avec changement de couleur]`
 
----
+
+##  Supprimer un rectangle existant
+
+1. Activer l'outil de sélection d'entité de QGIS 
+2. Cliquer sur le rectangle à supprimer. Il sera alors surligné en jaune pour montrer qu'il est bien sélectionné.
+3. Presser la touche `del` ou cliquer sur l'outil `supprimer l'entité` pour détruire le rectangle.
+4. Sauvegarder les données pour écrire la modification dans la base de données Geohistoricaldata.
+
 
 ## ✅ Bonnes pratiques de vectorisation
 
 ✔️ Toujours **englober entièrement** le symbole
-✔️ Laisser une **marge homogène** autour des lieux
+
 ✔️ Être **cohérent** dans la taille des rectangles pour un même type
+
 ✔️ Vérifier le **type sélectionné** avant de dessiner
+
 ✔️ Corriger les erreurs immédiatement (CTRL + clic)
 
 ---
@@ -154,9 +165,7 @@ Il est possible de corriger ou changer le type d’un rectangle déjà créé.
 ## 🚫 Erreurs courantes à éviter
 
 ❌ Rectangle trop petit (symbole coupé)
-❌ Rectangle trop grand (englobe plusieurs lieux)
 ❌ Mauvais type sélectionné
-❌ Oublier d’activer le bon bouton du plugin
 
 ---
 
