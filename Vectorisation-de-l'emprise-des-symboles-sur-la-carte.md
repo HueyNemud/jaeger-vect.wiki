@@ -26,7 +26,7 @@ Par exemple, le bourg de Pruym (aujourd'hui Prüm) :
 <img width="392" height="150" alt="image" src="https://github.com/user-attachments/assets/8880a334-3e10-4bd7-9fe7-a8e863830cfa" />
  
 
-3. Tous les **autres lieux ponctuels humains**
+3. Tous les **autres lieux ponctuels**
 
 Cette meta-catégorie regroupe tous les lieux ponctuels représentant des constructions humaines : moulins et autres bâtiments de production,  hameaux et villages, justices, etc.
 Elle contient une grande diversité de symboles dont les caractéristiques graphiques varient au sein d'une même feuille de l'atlas.
@@ -42,9 +42,15 @@ Ouvrir dans QGIS le projet `vectorisation.qgz` pour initialiser l'interface de t
 
 ### 🧩 Interface de travail
 
+📷 *Figure 1 : interface QGIS de travail*
+
+<img width="987" height="682" alt="image" src="https://github.com/user-attachments/assets/8c9dc5f4-8502-45ef-ad05-9a2a12064f2a" />
+
 Le projet QGIS est composé de **trois principales couches de données** et d'un **plugin de vectorisation**.
 
 #### Couches de données
+
+Sur la figure : les encadrés **(1)**, **(2)** et **(3)**.
 
 1. Couche vectorielle `Lieux`
 
@@ -58,21 +64,23 @@ Une connexion internet est nécessaire pour l'afficher et intéragir avec.
 
 2. Couche vectorielle `zones de saisie`
 
-...
+Cette couche non modifiable divise la feuille en cours de vectorisation en trois bandes verticales colorées.
+Chaque bande est attribuée à un contributeur.
+L'objectif est de vectoriser les lieux ponctuels situés **à l'intieur de sa zone attribuée**.
 
 3. Groupe `Feuilles`
 
-Ce groupe contient l'image non-géoréférencée de la feuille n°XXXIX de l'atlas.
+Ce groupe contient l'image non-géoréférencée des feuilles d'atlas à traiter.
+La feuille n° XXXIX est actuellement active par défaut.
 
 #### Plugin de vectorisation
 
-Présent à droite de la zone cartogrphique principale de QGIS, le plugin `Jäger Vectorizer` affiche trois boutons : "Ville", "Bourg" et "Autre"
+Présent à droite de la zone cartographique principale de QGIS (encadré n°4à, le plugin `Jäger Vectorizer` affiche trois boutons : "Ville", "Bourg" et "Autre".
 
+## 🎯 Principe général de la vecrtorisation
 
-## 🎯 Principe général de la vecrorisation
-
-1. Chaque lieu ponctuel sur la carte doit être vectorisé en **dessinant un rectangle englobant le symbole**.
-2. Le plugin Jäger Vectorizer permet d'activer avec un seul bouton l'outil QGIS pour dessiner des entités géographiques rectangulaires et d'affecter à ces entités le type correspondant au bouton.
+1. Chaque lieu ponctuel sur la carte doit être vectorisé en **dessinant un rectangle englobant son symbole**.
+2. Le plugin `Jäger Vectorizer` permet d'activer avec un seul bouton l'outil QGIS pour dessiner des entités géographiques rectangulaires et d'affecter à ces entités le type correspondant au bouton.
 
 ## ✏️ Dessiner un nouveau rectangle
 
@@ -80,52 +88,48 @@ Présent à droite de la zone cartogrphique principale de QGIS, le plugin `Jäge
 
 Dans le **plugin à droite**, cliquer sur l’un des boutons :
 
-* 🟥 **Ville**
-* 🟦 **Bourg**
-* ⚪ **Autre**
+* <img width="78" height="80" alt="Ville" src="https://github.com/user-attachments/assets/2705bba3-6cff-4bc1-a10f-49ee687a5f0a" />
+* <img width="74" height="85" alt="Bourg" src="https://github.com/user-attachments/assets/784ce4b6-1bd5-41de-b7b5-58423470442c" />
+* <img width="68" height="83" alt="Autre" src="https://github.com/user-attachments/assets/ceb47647-dd6d-41da-96e9-f1a3dfa31deb" />
 
 ➡️ Cela :
 
 * active la **vectorisation**
 * définit le **type** qui sera attribué aux nouveaux rectangles
 
-📷 *Figure 3 – Boutons du plugin de vectorisation*
-`[FIGURE À INSÉRER : zoom sur le plugin à droite avec les trois boutons]`
-
----
-
-### 2️⃣ Démarrer le dessin du rectangle
+### 2️⃣ Démarrer le dessin d'un rectangle
 
 Sur la carte :
 
-1. **Clic droit** → point de départ du rectangle
-2. Déplacer la souris pour ajuster la taille
+1. **Clic gauche** → fixe le point de départ du rectangle.
+2. Déplacer ensuite la souris pour étendre la forme.
 
 ⚠️ Le rectangle doit :
 
 * **englober entièrement le symbole du lieu**
-* inclure une **petite marge** (ne pas coller trop serré)
-
-📷 *Figure 4 – Début du tracé du rectangle*
-`[FIGURE À INSÉRER : rectangle en cours de dessin]`
-
----
+* inclure une **petite marge** (ne pas coller trop serré au symbole)
 
 ### 3️⃣ Finaliser le rectangle
 
-* **Clic gauche** → fin du tracé
+* **Clic droit** → fin du tracé
 * Le rectangle est automatiquement :
 
   * ajouté à la couche `Lieux`
   * associé au type sélectionné (Ville / Bourg / Autre)
 
-📷 *Figure 5 – Rectangle finalisé autour d’un lieu*
-`[FIGURE À INSÉRER : rectangle terminé autour d’un symbole]`
 
+📷 *Figure 2 – Tracé de rectangles sur des lieux*
+
+![Capturevidodu2025-12-2621-44-53-ezgif com-optimize](https://github.com/user-attachments/assets/79363bec-b6f8-4de0-9868-a169fe083ea3)
 
 ### 4 Sauvegarder les données
 
-Cliquez sur le bouton `sauvegarder les données` pour écrire la nouvelle entité dans la base de données Geohistoricaldata.
+Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la nouvelle entité dans la base de données Geohistoricaldata.
+
+📷 *Figure 3 – Bouton de sauvegarde des rectangles créés*
+
+<img width="521" height="117" alt="image" src="https://github.com/user-attachments/assets/e11d84b0-2411-4d72-84b7-63a08774ebc1" />
+
 
 ---
 
@@ -138,8 +142,9 @@ Cliquez sur le bouton `sauvegarder les données` pour écrire la nouvelle entit�
 
 ➡️ Le rectangle prend immédiatement le nouveau type.
 
-📷 *Figure 6 – Changement de type avec CTRL + clic*
-`[FIGURE À INSÉRER : rectangle sélectionné avec changement de couleur]`
+📷 *Figure 4 – Changement de type avec CTRL + clic*
+
+![Capturevidodu2025-12-2621-51-50-ezgif com-optimize](https://github.com/user-attachments/assets/4459f94e-15f6-4f3d-995e-f1a6201be8c6)
 
 
 ##  Supprimer un rectangle existant
@@ -148,6 +153,10 @@ Cliquez sur le bouton `sauvegarder les données` pour écrire la nouvelle entit�
 2. Cliquer sur le rectangle à supprimer. Il sera alors surligné en jaune pour montrer qu'il est bien sélectionné.
 3. Presser la touche `del` ou cliquer sur l'outil `supprimer l'entité` pour détruire le rectangle.
 4. Sauvegarder les données pour écrire la modification dans la base de données Geohistoricaldata.
+
+📷 *Figure 5 – Suppression de rectangles*
+
+![Capturevidodu2025-12-2621-54-39-ezgif com-optimize](https://github.com/user-attachments/assets/041a28af-b538-485a-8021-d21b30507209)
 
 
 ## ✅ Bonnes pratiques de vectorisation
@@ -165,10 +174,11 @@ Cliquez sur le bouton `sauvegarder les données` pour écrire la nouvelle entit�
 ## 🚫 Erreurs courantes à éviter
 
 ❌ Rectangle trop petit (symbole coupé)
+
 ❌ Mauvais type sélectionné
 
 ---
 
 ## 💾 Sauvegarde
 
-* Sauvegarder régulièrement le projet QGIS.
+* Sauvegarder régulièrement le projet QGIS 💾.
