@@ -122,7 +122,7 @@ Sur la carte :
 
 ![Capturevidodu2025-12-2621-44-53-ezgif com-optimize](https://github.com/user-attachments/assets/79363bec-b6f8-4de0-9868-a169fe083ea3)
 
-### 4 Sauvegarder les données
+### 4️⃣ Sauvegarder les données vers le serveur GeoHistoricalData
 
 Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la nouvelle entité dans la base de données Geohistoricaldata.
 
