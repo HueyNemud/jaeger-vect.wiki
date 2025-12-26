@@ -39,5 +39,5 @@ Le plugin est maintenant installé et prêt à être utilisé.
 
 ## 📝 Prochaine Étape : Démarrer la Vectorisation
 
-- suivre le tutoriel ...
+Suivez le tutoriel ➡️ [[Vectorisation-de-l'emprise-des-symboles-sur-la-carte]]
 
