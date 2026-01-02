@@ -1,4 +1,4 @@
-# Repérer et vectoriser les lieux ponctuels symbolisés sur l'atlas d’Allemagne de Jäger
+# A. Repérer et vectoriser les lieux ponctuels symbolisés sur l'atlas d’Allemagne de Jäger
 
 Ce guide explique comment vectoriser les **lieux** (villes, bourgs et autres lieux ponctuels) à partir des feuilles de l’**Atlas d’Allemagne de Jäger**, à l’aide du **plugin de vectorisation par rectangles** intégré au projet QGIS.
 
@@ -42,7 +42,7 @@ Ouvrir dans QGIS le projet `vectorisation.qgz` pour initialiser l'interface de t
 
 ### 🧩 Interface de travail
 
-📷 *Figure 1 : interface QGIS de travail*
+📷 *Figure A.1 : interface QGIS de travail*
 
 <img width="987" height="682" alt="image" src="https://github.com/user-attachments/assets/8c9dc5f4-8502-45ef-ad05-9a2a12064f2a" />
 
@@ -118,7 +118,7 @@ Sur la carte :
   * associé au type sélectionné (Ville / Bourg / Autre)
 
 
-📷 *Figure 2 – Tracé de rectangles sur des lieux*
+📷 *Figure A.2 – Tracé de rectangles sur des lieux*
 
 ![Capturevidodu2025-12-2621-44-53-ezgif com-optimize](https://github.com/user-attachments/assets/79363bec-b6f8-4de0-9868-a169fe083ea3)
 
@@ -126,7 +126,7 @@ Sur la carte :
 
 Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la nouvelle entité dans la base de données Geohistoricaldata.
 
-📷 *Figure 3 – Bouton de sauvegarde des rectangles créés*
+📷 *Figure A.3 – Bouton de sauvegarde des rectangles créés*
 
 <img width="521" height="117" alt="image" src="https://github.com/user-attachments/assets/e11d84b0-2411-4d72-84b7-63a08774ebc1" />
 
@@ -142,7 +142,7 @@ Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la no
 
 ➡️ Le rectangle prend immédiatement le nouveau type.
 
-📷 *Figure 4 – Changement de type avec CTRL + clic*
+📷 *Figure A.4 – Changement de type avec CTRL + clic*
 
 ![Capturevidodu2025-12-2621-51-50-ezgif com-optimize](https://github.com/user-attachments/assets/4459f94e-15f6-4f3d-995e-f1a6201be8c6)
 
@@ -154,7 +154,7 @@ Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la no
 3. Presser la touche `del` ou cliquer sur l'outil `supprimer l'entité` pour détruire le rectangle.
 4. Sauvegarder les données pour écrire la modification dans la base de données Geohistoricaldata.
 
-📷 *Figure 5 – Suppression de rectangles*
+📷 *Figure A.5 – Suppression de rectangles*
 
 ![Capturevidodu2025-12-2621-54-39-ezgif com-optimize](https://github.com/user-attachments/assets/041a28af-b538-485a-8021-d21b30507209)
 
@@ -183,15 +183,15 @@ Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la no
 
 * Sauvegarder régulièrement le projet QGIS 💾.
 
-# Résolution de problèmes
+# B. Résolution de problèmes
 
 
 ## Le mode de saisie `Rectangle à partir de l'emprise` n'est pas actif lorsqu'un bouton du plugin est pressé
 
 1. Activer la vue `Numérisation de formes` dans le menu `Vue ❯ Barres d'outils ❯ ☑ Numérisation de Formes`. Cela fera apparaitre une nouvelle barre d'outils sur l'interface de QGIS.
 2. Cliquer sur un bouton du plugin pour activer la saisie
-3. Utiliser le menu déroulant `⌄` sur la droite des boutons (1) puis (2) sur la figure A.1 pour (1) choisir `Numériser la forme` puis (2) `Rectangle à partir de l'emprise.
+3. Utiliser le menu déroulant `⌄` sur la droite des boutons (1) puis (2) sur la figure B.1 pour (1) choisir `Numériser la forme` puis (2) `Rectangle à partir de l'emprise.
 
-📷 Figure A.1 – Activer la saisie de rectangles à partir d'une emprise.
+📷 Figure B.1 – Activer la saisie de rectangles à partir d'une emprise.
 
 <img width="354" height="95" alt="image" src="https://github.com/user-attachments/assets/6697a25d-3754-47aa-aa13-b7eaef553b0f" />
