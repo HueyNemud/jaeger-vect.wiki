@@ -182,3 +182,16 @@ Cliquez sur le bouton `sauvegarder les données` (fig. 3:(1)) pour écrire la no
 ## 💾 Sauvegarde
 
 * Sauvegarder régulièrement le projet QGIS 💾.
+
+# Résolution de problèmes
+
+
+## Le mode de saisie `Rectangle à partir de l'emprise` n'est pas actif lorsqu'un bouton du plugin est pressé
+
+1. Activer la vue `Numérisation de formes` dans le menu `Vue ❯ Barres d'outils ❯ ☑ Numérisation de Formes`. Cela fera apparaitre une nouvelle barre d'outils sur l'interface de QGIS.
+2. Cliquer sur un bouton du plugin pour activer la saisie
+3. Utiliser le menu déroulant `⌄` sur la droite des boutons (1) puis (2) sur la figure A.1 pour (1) choisir `Numériser la forme` puis (2) `Rectangle à partir de l'emprise.
+
+📷 Figure A.1 – Activer la saisie de rectangles à partir d'une emprise.
+
+<img width="354" height="95" alt="image" src="https://github.com/user-attachments/assets/6697a25d-3754-47aa-aa13-b7eaef553b0f" />
